@@ -1,0 +1,163 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    
+            
+    padding-left: 30px;
+    border-radius: 30px 10px 40px 20px;
+    }
+
+h3{
+    color: white;
+    }
+ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    
+    display: flex;
+    justify-content: end;
+
+    }
+li a{
+            
+    border-radius: 15px;
+    font-size: 18px;
+    text-decoration: none;
+    display: flex;
+    padding: 20px;
+    font-size: 18px;
+    color: white;
+    }
+li a:hover{
+    
+    
+    
+    
+    color: yellow;
+    }
+li a.active{    /*    orooo page ilumm oronn kodukkanam active ahnnu enn kanikkan*/
+    background-color: rgb(30, 30, 30);
+    }
+body{
+    background-size: cover;
+    background-color:  rgb(218, 207, 207);
+}
+
+.container{
+    
+    width: 500px;
+    
+
+    margin: auto;
+    margin-top: 40px;
+    
+}
+h1 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100px;
+  transition: transform 0.5s ease;
+  opacity: 0.8;
+}
+
+h1:hover {
+  transform: scale(1.3);
+}
+.container1 {
+    margin-top: 75px;
+    
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    gap: 40px;                 /* Even spacing between images */
+    flex-wrap: wrap;           /* Wrap if screen smaller */
+    padding: 20px;
+}
+
+.image_align img {
+    width: auto;              /* Same size for all */
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.4s ease;
+}
+
+.image_align img:hover {
+    transform: scale(1.05);
+}
+/*------------------------------inee about--------------------------*/
+.container3{
+    width: 750px;
+    height: 400px;
+    background: color 0;
+    margin: auto;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    color: white;
+    text-align: justify;
+    
+    
+}
+.container3 p{
+    line-height: 30px;
+    text-shadow: 30px;
+    font-size: medium;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    opacity: 0.8;
+}
+/*------------------------------inee courses--------------------------*/
+.courses{
+    width: 750px;
+    height: auto;
+    background-color: 0;
+    margin: auto;
+    text-align: center;
+    margin-top: 20px;
+}
+.table_align{
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 25px;
+
+    
+    
+    
+}
+.table_align th,td{
+    margin-top: 15px;
+    text-align: center;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    opacity: 0.8;
+    
+    padding: 15px 10px;
+}
+.table_align th{
+    border: solid 1px rgb(199, 188, 188);
+}
+/*------------------------------inee contact--------------------------*/
+.contact{
+    width: 750px;
+    height: auto;
+    background-color: 0;
+    margin: auto;
+    text-align: center;
+    margin-top: 20px;
+
+}
+.tt{
+    margin-top: 20px;
+    width: 280px;
+    height: 22px;
+    padding: 15px;
+    border: none;
+    border: 4px;
+    opacity: 0.8;
+    color: black;
+    
+
+}
